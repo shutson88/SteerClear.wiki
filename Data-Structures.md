@@ -2,11 +2,14 @@ The JSON object that you should expect the server to return to you for a single 
 
 
     {
-      id: "id",
-      name: "name of animal",
-      type: "type of animal",
-      breed: "breed of animal",
-      latestW: "latest weight",
+	id: String,
+	managedBy: String,
+	name: String,
+	type: String,
+	breed: String,
+	date: Date,
+	latestWeight: Number	
     }
+
 
 

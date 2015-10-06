@@ -1,4 +1,4 @@
-The JSON object that you should expect the server to return to you for a single animal is:
+The animal model (used for adding an animal to database):
 
 
     {
